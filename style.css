@@ -12,3 +12,7 @@ body .eyebrow,body .project-kind,body .timeline .org,body .proof span,body .filt
 /* Hero portrait: replaces the central EM monogram. */
 .core.portrait{overflow:hidden;background:#fff;border:5px solid #fff;box-shadow:0 20px 60px #1a4ad53b}
 .core.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
+
+/* Soft blue portrait treatment blends white photo areas into the hero. */
+.core.portrait{background:#dceaff;border-color:#c5dcfa}
+.core.portrait img{mix-blend-mode:multiply}
