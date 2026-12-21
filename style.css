@@ -16,3 +16,40 @@ body .eyebrow,body .project-kind,body .timeline .org,body .proof span,body .filt
 /* Soft blue portrait treatment blends white photo areas into the hero. */
 .core.portrait{background:#dceaff;border-color:#c5dcfa}
 .core.portrait img{mix-blend-mode:multiply}
+
+/* A cohesive blue glass treatment, with readable opaque text. */
+:root{--ink:#132c50;--muted:#425c7b;--line:#aac5e266;--pale:#e4eefb;--glass:linear-gradient(135deg,#eaf5ffdb,#dfe9fbba);--shadow:0 18px 50px #234d8710}
+body{background:radial-gradient(ellipse at 4% 2%,#cce9fb 0,transparent 33%),radial-gradient(ellipse at 97% 14%,#d8ddfb 0,transparent 30%),linear-gradient(140deg,#eaf2fc,#e2edf9 55%,#deedfa);background-attachment:fixed}
+header{background:#e5eff9c9;border-bottom-color:#adc8e37a;backdrop-filter:blur(24px);box-shadow:0 5px 24px #193c6907}
+.monogram{background:linear-gradient(140deg,#245ad1,#183d86);box-shadow:0 5px 15px #174bd620}
+.nav-contact,.secondary,.menu,.filters button{background:#deebfac2;border-color:#acc5e1;color:#24466c}
+.nav-contact:hover,.secondary:hover{background:#c9def6}
+.hero{position:relative;padding-top:85px;padding-bottom:85px}
+h1 span{background:linear-gradient(110deg,#1245c5,#2277bb);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero-art{background:radial-gradient(ellipse at 65% 35%,#bddcfce6,transparent 70%),linear-gradient(145deg,#d9eefbcc,#d7dff2cc);border:1px solid #a9c9e58c;box-shadow:0 24px 75px #1d53841c,inset 0 1px 0 #edf7ffb3}
+.art-note{background:#ddecf6c9;border-color:#aec9e2b3;backdrop-filter:blur(14px);box-shadow:0 12px 30px #1b4c7a16}
+.note-icon{background:#cce0fa;color:#1746ab}.core.portrait{background:#d1e4f8;border-color:#bad5f2;box-shadow:0 18px 55px #1a4ad52e}
+.proof{background:linear-gradient(100deg,#c8e4f780,#d4def580);border-color:#a9c7e780;box-shadow:inset 0 1px 0 #edf7ff80}
+.proof strong{color:#173d7a}.proof-grid{padding-top:32px;padding-bottom:32px}
+.work-section{background:linear-gradient(130deg,#d6e8f8ad,#dce3f7a6 60%,#d8edf8b3);border-block:1px solid #b9cfe54d}
+.project,.teaching-panel,.credential-card{background:var(--glass);border-color:#a7c3df8c;backdrop-filter:blur(14px);box-shadow:var(--shadow)}
+.project{border-radius:20px}.project:hover,.credential-card:hover{box-shadow:0 24px 55px #244f8724;border-color:#7fa7d5;transform:translateY(-4px)}
+.credential-card{border-radius:17px;border-top:3px solid #6598d6;transition:transform .2s,box-shadow .2s,border-color .2s}
+.credential-card:nth-child(3n+2){background:linear-gradient(135deg,#e7edfbdd,#dbe8f7bd)}
+.credential-card:nth-child(3n){background:linear-gradient(135deg,#e0f0f9dd,#d9e5f7c9)}
+.tags span{background:#cbdef3a6;color:#204c79;border:1px solid #adc8e166;border-radius:999px}
+.filters button{border-radius:999px;box-shadow:0 3px 9px #28466c06}.filters button.active{background:linear-gradient(120deg,#235bd0,#173f8b);border-color:#2452a3;color:#edf5ff;box-shadow:0 5px 16px #1645a829}
+.primary{background:linear-gradient(115deg,#1c50d4,#2466c4);color:#f0f7ff;box-shadow:0 9px 25px #174bd630}
+.multimodal{background:linear-gradient(120deg,#cce5fa,#d4dcf7)}.visual-symbol{background:#e2effbc9;border:1px solid #acc9e780;box-shadow:0 10px 25px #254e8012}
+.tutor{background:linear-gradient(140deg,#d2e6f8,#dbe5f9)}.feedback-line{background:#e4f1fbc9;color:#30567a}.feedback-line.second{background:#285eb8e8;color:#edf6ff}
+.timeline article{border:1px solid #b3cce37a;border-left:3px solid #79a4d8;border-radius:14px;background:linear-gradient(110deg,#deebf8b3,#e8effb73);padding:28px;margin-bottom:16px;box-shadow:0 8px 25px #284b7607}
+.timeline article:nth-child(even){background:linear-gradient(110deg,#dce6f7a6,#e1eff970)}
+.learning-section{background:linear-gradient(120deg,#d2e6f7b3,#d7e0f4b3);border-color:#b4cce480}.teaching-panel{border-radius:20px}
+.credentials-section{background:radial-gradient(ellipse at 8% 10%,#c6e6f985,transparent 55%),linear-gradient(135deg,#e0eafa99,#d6e7f499);border-color:#b4cce480}
+.skills-grid>div{padding:25px;background:var(--glass);border:1px solid #afc9e280;border-radius:16px;box-shadow:0 8px 25px #284b7609}.skills-grid{gap:22px}.skills-grid h3{margin-top:0}
+.contact-section{background:radial-gradient(ellipse at 90% 15%,#275e8f80,transparent 60%),linear-gradient(120deg,#132f51,#153a63 65%,#203d69)}
+.contact-button{background:#c7dff2e6;color:#183e68;border:1px solid #a5c8e6;box-shadow:0 8px 30px #071d3826}
+footer{background:#102940;color:#b7cde2}.skip{background:#d4e7fa}.caveat{color:#506681}
+@media(max-width:720px){.hero{padding-top:50px;padding-bottom:48px}.navlinks{background:#dceaf8ed;backdrop-filter:blur(24px);border-bottom:1px solid #abc5df}.timeline article{padding:23px}.skills-grid>div{padding:23px}.art-note{backdrop-filter:blur(8px)}}
+@media(prefers-reduced-motion:reduce){.credential-card,.project{transition:none}.credential-card:hover,.project:hover{transform:none}}
+
