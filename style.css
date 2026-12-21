@@ -107,3 +107,7 @@ header{background:#eef2f6e6}
 @media(max-width:1000px){.orbit-one{width:310px;height:240px}.orbit-two{width:240px;height:320px}.hero-art::before{width:230px;height:230px}.note-one{top:48px;left:16px}.note-two{bottom:45px;right:16px}.art-note{padding:11px 13px}}
 @media(max-width:720px){.orbit-one{width:285px;height:225px}.orbit-two{width:220px;height:300px}.hero-art{border-radius:23px}.note-one{top:42px;left:14px}.note-two{bottom:42px;right:14px}.art-label,.art-footer{left:20px;font-size:9px}.art-note strong{font-size:12px}.art-note small{font-size:10px}}
 
+
+/* Distinct translucent fills inside the two orbital ellipses. */
+.orbit-one{background:linear-gradient(135deg,rgba(64,172,229,.30),rgba(105,191,235,.12) 65%,rgba(64,137,217,.24));border-color:rgba(48,135,190,.5);box-shadow:inset 0 0 35px rgba(88,172,227,.14),0 0 0 7px rgba(123,192,232,.06)}
+.orbit-two{background:linear-gradient(145deg,rgba(165,132,221,.29),rgba(187,162,231,.16) 60%,rgba(119,126,207,.27));border:1px solid rgba(132,111,184,.48);box-shadow:inset 0 0 35px rgba(158,129,213,.12)}
