@@ -122,3 +122,7 @@ header{background:#eef2f6e6}
 /* Fine outer orbit lines, without wide coloured bands. */
 .hero-art .orbit-one{border:1px solid rgba(48,135,190,.58);background:transparent;box-shadow:none}
 .hero-art .orbit-two{border:1px solid rgba(132,103,187,.52);background:transparent;box-shadow:none}
+
+/* Translucent interiors with the existing fine outer outlines. */
+.hero-art .orbit-one{background:rgba(65,160,220,.18)}
+.hero-art .orbit-two{background:rgba(163,133,216,.18)}
