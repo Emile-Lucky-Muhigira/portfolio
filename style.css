@@ -53,3 +53,39 @@ footer{background:#102940;color:#b7cde2}.skip{background:#d4e7fa}.caveat{color:#
 @media(max-width:720px){.hero{padding-top:50px;padding-bottom:48px}.navlinks{background:#dceaf8ed;backdrop-filter:blur(24px);border-bottom:1px solid #abc5df}.timeline article{padding:23px}.skills-grid>div{padding:23px}.art-note{backdrop-filter:blur(8px)}}
 @media(prefers-reduced-motion:reduce){.credential-card,.project{transition:none}.credential-card:hover,.project:hover{transform:none}}
 
+
+/* Local colour accents, with quiet neutral space between sections. */
+body{background:#f3f5f8;background-attachment:scroll}
+header{background:#eef2f6e6}
+.hero{background:none}.hero-art{background:radial-gradient(ellipse at 65% 35%,#bddcfca6,transparent 70%),linear-gradient(145deg,#e0edf9,#e5e8f5)}
+.proof{background:#e7edf5;border-color:#cbd6e3}
+.about{background:none}
+.work-section{background:#edf0f5;border-color:#d8dfe9}
+.project{background:linear-gradient(135deg,#f4f7fbe6,#e8eff8cc)}
+.project[data-category="human"]{background:linear-gradient(135deg,#f1edfae6,#e7e2f3cc);border-color:#cfc5e3}
+.project[data-category="analytics"]{background:linear-gradient(135deg,#edf6f4e6,#dfeee9cc);border-color:#bfd9d0}
+.project[data-category="systems"]{background:linear-gradient(135deg,#f8f1e6e6,#f0e8dbcc);border-color:#ded0b8}
+.tags span{background:#dce6f1b3;border-color:#c0cfe066;color:#294766}
+.project[data-category="human"] .tags span{background:#ddd6ec99;color:#50446e;border-color:#cabdde66}
+.project[data-category="analytics"] .tags span{background:#cfe5dd99;color:#315b50;border-color:#b8d4c966}
+.project[data-category="systems"] .tags span{background:#eaddc699;color:#68583c;border-color:#d5c5a866}
+.multimodal{background:linear-gradient(120deg,#dce8f8,#e6dff3)}
+.tutor{background:linear-gradient(140deg,#e5def4,#eee6f5)}
+.tutor .feedback-line{background:#f1ebf8d9;color:#594a75}.tutor .feedback-line.second{background:#6b5b97;color:#f3effb}
+.timeline article{background:#eaf0f7b3;border-color:#c8d5e3;border-left-color:#7e9fca}
+.timeline article:nth-child(even){background:#eeebf5b3;border-color:#d4cde0;border-left-color:#a596bd}
+.learning-section{background:linear-gradient(120deg,#eeeaf5,#e8e4f1);border-color:#d5cde1}
+.teaching-panel{background:linear-gradient(135deg,#f3eff9e6,#e4dff0cc);border-color:#ccc1df}
+.credentials-section{background:#eef2f0;border-color:#d2ddd7}
+.credential-card{background:linear-gradient(135deg,#eef4fbe6,#e2ebf6cc);border-color:#c2d2e3;border-top-color:#7399c5}
+.credential-card:nth-child(2){background:linear-gradient(135deg,#f0ebf8e6,#e5def1cc);border-color:#cfc4e2;border-top-color:#a18abd}
+.credential-card:nth-child(3){background:linear-gradient(135deg,#eaf4efe6,#dcebe3cc);border-color:#bed5c6;border-top-color:#79a48b}
+.credential-card:nth-child(4){background:linear-gradient(135deg,#f8f0e5e6,#efe2cfcc);border-color:#decbb0;border-top-color:#c3a06c}
+.credential-card:nth-child(5){background:linear-gradient(135deg,#eaf4f4e6,#dcebedcc);border-color:#bdd4d7;border-top-color:#78a6ad}
+.credential-card:nth-child(6){background:linear-gradient(135deg,#f7ededed,#efdfdfcc);border-color:#dfc8ca;border-top-color:#bc9098}
+.skills-grid>div{background:#e8eef7b3;border-color:#c8d5e3}
+.skills-grid>div:nth-child(2){background:#ece7f3b3;border-color:#d2c8df}
+.skills-grid>div:nth-child(3){background:#e4efebb3;border-color:#c4d8cf}
+.contact-section{background:radial-gradient(ellipse at 90% 15%,#52608c66,transparent 60%),linear-gradient(120deg,#162c48,#243d5c)}
+@media(max-width:720px){.navlinks{background:#edf1f7f2;border-color:#cbd5e3}}
+
