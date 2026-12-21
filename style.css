@@ -118,3 +118,7 @@ header{background:#eef2f6e6}
 
 /* Small refinements to professional experience and education. */
 .timeline article{position:relative;box-shadow:0 8px 24px #284b7609;transition:border-color .2s,box-shadow .2s}.timeline article:hover{border-left-color:#346cb6;box-shadow:0 12px 30px #284b7614}.timeline .when{align-self:start;justify-self:start;background:#d8e4f1a6;padding:7px 12px;border-radius:7px;font-size:12px;letter-spacing:.5px}.education h3{padding-left:15px;border-left:3px solid #a18abd}.education p{padding-left:18px}.credential-card li a:hover{color:#183f8e;text-decoration-thickness:2px}.teaching-panel h3{line-height:1.35}
+
+/* Fine outer orbit lines, without wide coloured bands. */
+.hero-art .orbit-one{border:1px solid rgba(48,135,190,.58);background:transparent;box-shadow:none}
+.hero-art .orbit-two{border:1px solid rgba(132,103,187,.52);background:transparent;box-shadow:none}
