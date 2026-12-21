@@ -115,3 +115,6 @@ header{background:#eef2f6e6}
 /* Colour only the two large outer orbital rings. */
 .hero-art .orbit-one{background:transparent;border:12px solid rgba(66,155,211,.28);box-shadow:inset 0 0 0 1px rgba(60,133,191,.30),0 0 0 1px rgba(60,133,191,.22)}
 .hero-art .orbit-two{background:transparent;border:12px solid rgba(156,125,209,.28);box-shadow:inset 0 0 0 1px rgba(127,98,181,.28),0 0 0 1px rgba(127,98,181,.22)}
+
+/* Small refinements to professional experience and education. */
+.timeline article{position:relative;box-shadow:0 8px 24px #284b7609;transition:border-color .2s,box-shadow .2s}.timeline article:hover{border-left-color:#346cb6;box-shadow:0 12px 30px #284b7614}.timeline .when{align-self:start;justify-self:start;background:#d8e4f1a6;padding:7px 12px;border-radius:7px;font-size:12px;letter-spacing:.5px}.education h3{padding-left:15px;border-left:3px solid #a18abd}.education p{padding-left:18px}.credential-card li a:hover{color:#183f8e;text-decoration-thickness:2px}.teaching-panel h3{line-height:1.35}
