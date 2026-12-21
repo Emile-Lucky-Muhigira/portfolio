@@ -143,3 +143,6 @@ header{background:#eef2f6e6}
 .hero-intro,.location,.about-copy p,.section-top>p,.project p,.project h4,.timeline p,.education p,.teaching-panel p,.skills-grid p,.credential-card>p:not(.project-kind),.credential-card li span,.dashboard-details dd,.proof span{color:#27313d}
 .caveat{color:#35404c}.art-note small{color:#2d3c4e}.art-label,.art-footer,.visual-caption{color:#34465c}.filters button{color:#293847}.filters button.active{color:#edf5ff}
 .contact-copy>p:not(.eyebrow),.contact-inner>p:not(.eyebrow),.collaboration-panel dd{color:#dce7f4}.collaboration-location,footer{color:#ccdaeb}
+
+/* Paired writing and tutor-review icons match the adjacent project banner. */
+.tutor.capstone-icons{flex-direction:row;gap:30px}.capstone-icons .visual-symbol{color:#65528f;background:#ece5f7cc;border-color:#d0c3e4}.capstone-icons .connection{background:#a38bc7}.capstone-icons .visual-caption{color:#59486f}.capstone-icons svg{display:block}
