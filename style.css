@@ -146,3 +146,6 @@ header{background:#eef2f6e6}
 
 /* Paired writing and tutor-review icons match the adjacent project banner. */
 .tutor.capstone-icons{flex-direction:row;gap:30px}.capstone-icons .visual-symbol{color:#65528f;background:#ece5f7cc;border-color:#d0c3e4}.capstone-icons .connection{background:#a38bc7}.capstone-icons .visual-caption{color:#59486f}.capstone-icons svg{display:block}
+
+/* Consistent paired-icon banners for the public-health projects. */
+.mini-visual.paired-health{flex-direction:row;gap:30px}.paired-health svg{display:block}.health-visual .visual-symbol{background:#dce9f5;color:#204c85;border-color:#9cbbdd}.health-visual .connection{background:#86acd7}.health-visual .visual-caption{color:#d2e3f5}.dashboard-visual{background:linear-gradient(125deg,#d6e9e4,#cbdfe0)}.dashboard-visual .visual-symbol{background:#e1efebcc;color:#356f66;border-color:#abcfc5}.dashboard-visual .connection{background:#83b6aa}.dashboard-visual .visual-caption{color:#335f56}.paired-health .visual-caption{font-size:10px;letter-spacing:1.4px}
