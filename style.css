@@ -132,3 +132,8 @@ header{background:#eef2f6e6}
 
 /* Centre the summation glyph within its icon tile. */
 .note-one .note-icon{display:flex;align-items:center;justify-content:center;line-height:1;font-family:Arial,sans-serif;padding:0 0 3px;flex-shrink:0}
+
+/* Match credential-card hover lift on work-experience cards. */
+.timeline article{transition:transform .2s,box-shadow .2s,border-color .2s}
+.timeline article:hover{transform:translateY(-4px);box-shadow:0 24px 55px #244f8724;border-color:#7fa7d5}
+@media(prefers-reduced-motion:reduce){.timeline article{transition:none}.timeline article:hover{transform:none}}
